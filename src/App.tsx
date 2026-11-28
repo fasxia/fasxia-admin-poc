@@ -1,18 +1,23 @@
+import { Logo } from './assets/logo'
+
 function App() {
   return (
-    <main className="min-h-svh bg-slate-50 px-6 py-16 font-sans text-slate-950 sm:px-10">
-      <section className="mx-auto max-w-3xl border-l-2 border-emerald-600 py-4 pl-6 sm:mt-16">
-        <p className="text-sm font-semibold tracking-widest text-slate-500">
-          FASXIA ADMIN POC
-        </p>
-        <h1 className="mt-5 text-3xl leading-tight font-semibold tracking-tight sm:text-4xl">
+    <div className="min-h-svh bg-background text-foreground">
+      <header className="border-b border-sidebar-border bg-sidebar text-sidebar-foreground">
+        <div className="mx-auto flex h-(--header-height) max-w-6xl items-center gap-3 px-6 sm:px-8">
+          <Logo aria-hidden="true" className="shrink-0 text-sidebar-primary" />
+          <span className="text-base font-semibold">FASXIA Admin PoC</span>
+        </div>
+      </header>
+      <main className="mx-auto max-w-6xl px-6 py-12 sm:px-8 sm:py-16">
+        <h1 className="max-w-2xl text-2xl leading-snug font-semibold tracking-tight sm:text-3xl">
           새로운 어드민을 설계할 공간입니다.
         </h1>
-        <p className="mt-4 max-w-xl text-base leading-7 text-slate-600">
+        <p className="mt-4 max-w-xl text-base leading-7 text-muted-foreground">
           화면 구상을 바탕으로 이곳에서 디자인 PoC를 시작합니다.
         </p>
-      </section>
-    </main>
+      </main>
+    </div>
   )
 }
 

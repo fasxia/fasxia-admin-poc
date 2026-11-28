@@ -4,6 +4,13 @@ FASXIA 어드민 화면을 검토하기 위한 독립된 디자인 PoC 프로젝
 React, TypeScript, Vite와 Tailwind CSS로 구성했습니다.
 화면 구상은 이후 요청에 따라 구현하며, 현재 화면은 실행 확인용입니다.
 
+## 디자인 기준
+
+색상·로고·기본 글꼴은 [fasxia/fasxia-admin](https://github.com/fasxia/fasxia-admin)을
+기준으로 맞췄습니다. 토큰과 원본 커밋은 `DESIGN.md`에 기록했습니다.
+Inter는 로컬에서 제공하므로 외부 폰트 CDN 연결이 필요하지 않습니다.
+새 화면은 `src/styles/theme.css`의 의미별 Tailwind 토큰을 사용합니다.
+
 ## 로컬 실행
 
 Node.js 24 이상과 pnpm 11.11.0을 사용합니다. 이 Mac의 검증 버전은 Node.js
