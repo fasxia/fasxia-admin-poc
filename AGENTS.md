@@ -8,6 +8,12 @@
 - Company documents live at `/Users/doug/01_Work/01_fasxia`; use its README to find relevant references. Do not copy the company workspace into this repository.
 - The current starter is only a setup confirmation page, not an approved admin design.
 
+## Design authority
+
+- Follow `DESIGN.md` and `src/styles/theme.css`, derived from `fasxia/fasxia-admin` at the recorded commit.
+- Reuse `src/assets/logo.tsx` for the FASXIA mark and semantic Tailwind colors for UI.
+- The reference application's business logic, authentication and analytics are outside this PoC.
+
 ## Tooling
 
 - React, TypeScript, Vite, Tailwind CSS through `@tailwindcss/vite`.
